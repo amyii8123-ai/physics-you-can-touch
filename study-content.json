@@ -1,0 +1,748 @@
+{
+  "chapters": [
+    "Sound Waves|ശബ്ദതരംഗങ്ങൾ",
+    "Lenses|ലെൻസുകൾ",
+    "The World of Colours and Vision|വർണങ്ങളുടെയും കാഴ്ചയുടെയും ലോകം",
+    "Magnetic Effect of Electric Current|വൈദ്യുതപ്രവാഹത്തിന്റെ കാന്തികഫലം",
+    "Electric Energy Consumption and Conservation|വൈദ്യുതോർജം ഉപഭോഗവും സംരക്ഷണവും",
+    "Electromagnetic Induction in Daily Life|നിത്യജീവിതത്തിലെ വൈദ്യുതകാന്തിക പ്രേരണം",
+    "Mechanical Advantage in Action|യാന്ത്രികലാഭം പ്രവർത്തനത്തിൽ"
+  ],
+  "groups": [
+    [
+      35,
+      36,
+      37,
+      14,
+      38,
+      39
+    ],
+    [
+      40,
+      23,
+      41
+    ],
+    [
+      20,
+      26,
+      42,
+      27,
+      29,
+      43,
+      28,
+      24,
+      25
+    ],
+    [
+      5,
+      6,
+      7,
+      44,
+      8,
+      45
+    ],
+    [
+      1,
+      3,
+      46,
+      2,
+      4,
+      31,
+      47,
+      34
+    ],
+    [
+      9,
+      55,
+      10,
+      11,
+      12,
+      33,
+      13,
+      48
+    ],
+    [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ]
+  ],
+  "labs": [
+    {
+      "name": "Complete and broken circuits|അടഞ്ഞതും തുറന്നതുമായ സർക്യൂട്ടുകൾ",
+      "why": "A continuous path lets conventional current flow from + through the lamp to −. Either gap stops it.|പാത പൂർത്തിയായാൽ പുറം സർക്യൂട്ടിൽ + ൽ നിന്ന് വിളക്കിലൂടെ − ലേക്ക് കറന്റ് ഒഴുകുന്നു. എവിടെ മുറിഞ്ഞാലും പ്രവാഹം നിലയ്ക്കും.",
+      "formula": "I = V / 6 Ω",
+      "q": "Can a closed switch light a lamp with a loose wire?|വയർ വിട്ടുപോയാൽ സ്വിച്ച് അടച്ചാലും വിളക്ക് കത്തുമോ?",
+      "world": "Torch switch|ടോർച്ചിലെ സ്വിച്ച്"
+    },
+    {
+      "name": "Resistance and current|പ്രതിരോധവും കറന്റും",
+      "why": "More area reduces wire resistance. At fixed voltage the 6 Ω lamp receives more current.|ഛേദതല വിസ്തീർണം കൂടുമ്പോൾ കമ്പിയുടെ പ്രതിരോധം കുറയും. അതേ വോൾട്ടതയിൽ 6 Ω വിളക്കിലൂടെ കൂടുതൽ കറന്റ് ഒഴുകും.",
+      "formula": "R = ρL/A + Rₐ + 6 Ω",
+      "q": "Will a thicker wire make the lamp brighter?|കമ്പിയുടെ കനം കൂട്ടിയാൽ പ്രകാശം കൂടുമോ?",
+      "world": "Long extension cords|നീളമുള്ള എക്സ്റ്റൻഷൻ വയർ"
+    },
+    {
+      "name": "Series and parallel circuits|ശ്രേണിയും സമാന്തരവും",
+      "why": "Series lamps share one path. Parallel lamps share the branch voltage. A feeder resistor drops some voltage.|ശ്രേണിയിൽ ഒരേ പാതയാണ്. സമാന്തര ശാഖകളിൽ ഒരേ വോൾട്ടതയാണ്. പൊതുവായ പ്രതിരോധത്തിൽ വോൾട്ടത കുറയും.",
+      "formula": "V = IR • Rₗ = 6 Ω",
+      "q": "Which wiring keeps another lamp on after a break?|ഒരു ബൾബ് കേടായാലും മറ്റൊന്ന് ഏത് രീതിയിൽ കത്തും?",
+      "world": "Home lighting|വീട്ടിലെ വിളക്കുകൾ"
+    },
+    {
+      "name": "Heating effect|താപഫലം",
+      "why": "Heating power quadruples. A 10 J/K wire loses 0.5 W per kelvin above room temperature. A real fuse melts at its limit.|താപപവർ നാലിരട്ടിയാകും. 10 J/K താപധാരിതയുള്ള കമ്പി മുറിയേക്കാൾ ഓരോ കെൽവിൻ ഉയരുമ്പോഴും 0.5 W നഷ്ടപ്പെടുത്തുന്നു. ഫ്യൂസ് അമിതചൂടിൽ ഉരുകും.",
+      "formula": "P = I²R • 5 m / 1 mm²",
+      "q": "What if you double the current?|കറന്റ് ഇരട്ടിയാക്കിയാൽ എന്താകും?",
+      "world": "Heaters, fuses and lamp filaments|ഹീറ്റർ, ഫ്യൂസ്, ഫിലമെന്റ്"
+    },
+    {
+      "name": "Electric power and energy|വൈദ്യുത പവറും ഊർജവും",
+      "why": "A longer run can outweigh a lower power rating. One unit is 1 kWh.|സമയം കൂടിയാൽ കുറഞ്ഞ പവറിലും കൂടുതൽ ഊർജം ചെലവാകും. ഒരു യൂണിറ്റ് 1 kWh ആണ്.",
+      "formula": "E = Pt",
+      "q": "Can a low-power device use more energy?|കുറഞ്ഞ പവറുള്ള ഉപകരണത്തിന് കൂടുതൽ ഊർജം ഉപയോഗിക്കാനാകുമോ?",
+      "world": "60 W fan or 1 kW iron|60 W ഫാൻ അല്ലെങ്കിൽ 1 kW ഇസ്തിരിപ്പെട്ടി"
+    },
+    {
+      "name": "Straight wire and compass|നേരായ കമ്പിയും വടക്കുനോക്കിയും",
+      "why": "The needle lies tangent to the circular field. Point your right thumb along current. Curled fingers show the field. Earth’s field is omitted.|സൂചി വൃത്തത്തിന്റെ സ്പർശരേഖയിൽ നിൽക്കും. വലതുകൈയിലെ തള്ളവിരൽ പ്രവാഹദിശയിൽ പിടിക്കുമ്പോൾ മറ്റു വിരലുകൾ മണ്ഡലദിശ കാണിക്കും. ഭൂകാന്തികത ഒഴിവാക്കി.",
+      "formula": "B = μ₀I / (2πr)",
+      "q": "What will reverse the compass?|സൂചിയുടെ ദിശ എങ്ങനെ മാറ്റാം?",
+      "world": "Compass near a cable|കേബിളിനടുത്തുള്ള വടക്കുനോക്കി"
+    },
+    {
+      "name": "Coil and solenoid|കോയിലും സോളിനോയ്ഡും",
+      "why": "Turns reinforce the field. Reversing current swaps the poles. The 20 cm long coil uses an illustrative 10× core factor.|ചുറ്റുകൾ മണ്ഡലം ശക്തമാക്കും. കറന്റ് തിരിച്ചാൽ ധ്രുവങ്ങൾ മാറും. 20 cm കോയിലിൽ കോർ മണ്ഡലത്തെ പത്തിരട്ടിയാക്കുന്നതായി കരുതുന്നു.",
+      "formula": "B ≈ μNI/L",
+      "q": "Does adding turns reverse the poles?|ചുറ്റുകൾ കൂട്ടിയാൽ ധ്രുവങ്ങൾ മാറുമോ?",
+      "world": "Relay|റിലേ"
+    },
+    {
+      "name": "Lifting electromagnet|വൈദ്യുതകാന്തം",
+      "why": "The core concentrates flux. A small gap model lifts a 2 g load when attraction exceeds weight. Residual magnetism is ignored.|കോർ ഫ്ലക്സ് കേന്ദ്രീകരിക്കുന്നു. ചെറിയ വിടവിൽ ആകർഷണം ഭാരത്തേക്കാൾ കൂടുമ്പോൾ 2 g വസ്തു ഉയരും. അവശിഷ്ട കാന്തികത അവഗണിച്ചു.",
+      "formula": "F ≈ B²A / 2μ₀ • A = 1 cm²",
+      "q": "Does the load stay up without power?|വൈദ്യുതി നിലച്ചാലും ഭാരം ഉയർന്നു നിൽക്കുമോ?",
+      "world": "Scrap crane|ഇരുമ്പ് ഉയർത്തുന്ന ക്രെയിൻ"
+    },
+    {
+      "name": "Motor principle|മോട്ടോർ തത്ത്വം",
+      "why": "Opposite forces turn the coil. Brushes touch a split ring that swaps coil current every half-turn. Speed illustrates an average drag-limited response.|വിപരീത ബലങ്ങൾ കോയിൽ തിരിക്കുന്നു. ബ്രഷുകളുമായി തൊടുന്ന സ്പ്ലിറ്റ് റിങ് ഓരോ അർധവട്ടത്തിലും കോയിലിലെ പ്രവാഹം മാറ്റുന്നു. വേഗം ഏകദേശമാണ്.",
+      "formula": "τ = NBIA sin θ",
+      "q": "What if both current and field reverse?|കറന്റും മണ്ഡലവും ഒരുമിച്ച് തിരിച്ചാൽ എന്താകും?",
+      "world": "Toy motor|കളിപ്പാട്ട മോട്ടോർ"
+    },
+    {
+      "name": "Magnet and coil|കാന്തവും കോയിലും",
+      "why": "Motion changes linked flux. Reversing motion reverses emf at the same position. This model uses a smooth, symmetric field peak at the coil.|ചലനം ഫ്ലക്സ് മാറ്റുന്നു. ഒരേ സ്ഥാനത്ത് ചലനം തിരിച്ചാൽ ഇഎംഎഫും തിരിയും. കോയിലിന്റെ മധ്യത്തിൽ മണ്ഡലം പരമാവധിയാണ്.",
+      "formula": "ε = −N ΔΦ/Δt • R = 10 Ω",
+      "q": "Does a strong stationary magnet sustain current?|ശക്തമായ കാന്തം നിശ്ചലമായാൽ കറന്റ് തുടരുമോ?",
+      "world": "Dynamic microphone|ഡൈനാമിക് മൈക്രോഫോൺ"
+    },
+    {
+      "name": "AC generator|എസി ജനറേറ്റർ",
+      "why": "The shaft turns the coil, changing flux fastest as it crosses zero. Each brush stays on its own slip ring. Voltage reverses every half-turn, even with an open load.|അച്ചുതണ്ട് കോയിൽ തിരിക്കുന്നു. ഫ്ലക്സ് പൂജ്യം കടക്കുമ്പോൾ മാറ്റം ഏറ്റവും വേഗത്തിലാണ്. ഓരോ ബ്രഷും സ്വന്തം സ്ലിപ്പ് റിങ്ങിൽ തൊടുന്നു. പാത മുറിഞ്ഞാലും ഓരോ അർധവട്ടത്തിലും വോൾട്ടത തിരിയും.",
+      "formula": "Φ = BA cos θ • ε = NBAω sin θ",
+      "q": "Will an open wire stop the voltage too?|വയർ മുറിച്ചാൽ വോൾട്ടതയും ഇല്ലാതാകുമോ?",
+      "world": "Alternator|ആൾട്ടർനേറ്റർ"
+    },
+    {
+      "name": "DC generator|ഡിസി ജനറേറ്റർ",
+      "why": "The two halves exchange brushes as coil emf reverses. The output keeps one polarity but falls to zero twice per turn.|കോയിലിലെ ഇഎംഎഫ് തിരിയുമ്പോൾ രണ്ടു പാതികളും ബ്രഷുകൾ മാറുന്നു. ധ്രുവത ഒരേപോലെ തുടരും. ഓരോ വട്ടത്തിലും രണ്ടുതവണ വോൾട്ടത പൂജ്യമാകും.",
+      "formula": "V = NBAω |sin θ|",
+      "q": "Is this DC constant?|ഈ ഡിസി സ്ഥിരമാണോ?",
+      "world": "Simple dynamo|ലളിതമായ ഡൈനമോ"
+    },
+    {
+      "name": "Generator comparison|ജനറേറ്ററുകളുടെ താരതമ്യം",
+      "why": "Follow the same rotor angle on both traces. Slip rings preserve the alternating sign. A split ring switches which end reaches each brush.|രണ്ട് ഗ്രാഫിലും ഒരേ കോണം നോക്കുക. സ്ലിപ്പ് റിങ്ങിൽ ചിഹ്നം മാറും. സ്പ്ലിറ്റ് റിങ് ബ്രഷിലെത്തുന്ന കോയിലറ്റം മാറ്റും.",
+      "formula": "AC ∝ sin θ • DC ∝ |sin θ|",
+      "q": "Which waveform crosses below zero?|ഏത് തരംഗം പൂജ്യത്തിനു താഴെ പോകും?",
+      "world": "Generator terminals|ജനറേറ്റർ ടെർമിനലുകൾ"
+    },
+    {
+      "name": "Transformer|ട്രാൻസ്ഫോർമർ",
+      "why": "Changing core flux links both windings. More secondary turns raise AC voltage. Steady DC gives no continuous output. Switching transients and losses are omitted.|മാറുന്ന ഫ്ലക്സ് രണ്ടു കോയിലുകളെയും ബന്ധിപ്പിക്കുന്നു. സെക്കൻഡറി ചുറ്റുകൾ കൂട്ടിയാൽ എസി വോൾട്ടത കൂടും. സ്ഥിര ഡിസിയിൽ തുടർച്ചയായ ഔട്ട്പുട്ടില്ല. നഷ്ടവും ക്ഷണികഫലവും ഒഴിവാക്കി.",
+      "formula": "V₂/V₁ = N₂/N₁ • P₁ = P₂",
+      "q": "Can steady DC keep the secondary active?|സ്ഥിര ഡിസി സെക്കൻഡറിയിൽ വോൾട്ടത നിലനിർത്തുമോ?",
+      "world": "Power distribution|വൈദ്യുത വിതരണം"
+    },
+    {
+      "name": "Reflection of sound|ശബ്ദത്തിന്റെ പ്രതിപതനം",
+      "why": "Measure both sound paths from the normal to the reflecting wall. The angles are equal.|പ്രതിഫലന ഭിത്തിയിലെ ലംബത്തിൽ നിന്ന് ശബ്ദത്തിന്റെ രണ്ടു പാതകളുടെയും കോണുകൾ അളക്കുക. അവ തുല്യമാണ്.",
+      "formula": "i = r",
+      "q": "From which line do we measure angles?|ഏതു രേഖയിൽ നിന്നാണ് കോണുകൾ അളക്കുന്നത്?",
+      "world": "Sound reflectors|ശബ്ദ പ്രതിഫലകങ്ങൾ"
+    },
+    {
+      "name": "Plane mirror image|സമതല ദർപ്പണം",
+      "why": "Only the dashed backward extensions meet behind the mirror. The image is virtual and as far behind as the object is in front.|പിന്നിലേക്ക് നീട്ടിയ വരകൾ മാത്രമാണ് പിന്നിൽ കൂട്ടിമുട്ടുന്നത്. മിഥ്യാ പ്രതിബിംബത്തിന്റെയും വസ്തുവിന്റെയും ദർപ്പണത്തിൽ നിന്നുള്ള അകലം തുല്യമാണ്.",
+      "formula": "dᵢ = dₒ",
+      "q": "Does light pass behind the mirror?|പ്രകാശം ദർപ്പണത്തിനു പിന്നിലേക്ക് പോകുമോ?",
+      "world": "Dressing mirror|മുഖക്കണ്ണാടി"
+    },
+    {
+      "name": "Concave and convex mirrors|കോൺകേവ്, കോൺവെക്സ് ദർപ്പണങ്ങൾ",
+      "why": "Converging rays give an inverted real image. If only their backward extensions meet, the image is upright and virtual. At the focus outgoing rays are parallel.|രശ്മികൾ കൂടുന്നിടത്ത് തലകീഴായ യഥാർഥ പ്രതിബിംബം ലഭിക്കും. പിന്നിലേക്ക് നീട്ടിയ രേഖകൾ മാത്രം കൂടിയാൽ നിവർന്ന മിഥ്യാ പ്രതിബിംബം ലഭിക്കും. ഫോക്കസിൽ നിന്ന് വന്നവ സമാന്തരമായി പോകും.",
+      "formula": "1/f = 1/u + 1/v",
+      "q": "Can a concave mirror give an upright image?|കോൺകേവ് ദർപ്പണത്തിൽ നിവർന്ന പ്രതിബിംബം ലഭിക്കുമോ?",
+      "world": "Shaving mirror|ഷേവിങ് ദർപ്പണം"
+    },
+    {
+      "name": "Multiple reflections|ബഹുപ്രതിപതനം",
+      "why": "Each mirror reflects images in the other. The object bisects the angle and the chosen angles divide a full circle exactly.|ഓരോ ദർപ്പണവും മറ്റേതിലെ പ്രതിബിംബങ്ങളും കാണിക്കുന്നു. വസ്തു കോണിന്റെ മധ്യത്തിലാണ്. തിരഞ്ഞെടുത്ത കോണുകൾ കൊണ്ട് 360° പൂർണമായി ഹരിക്കാം.",
+      "formula": "n = 360°/θ − 1",
+      "q": "How many images appear at 90°?|90° ൽ എത്ര പ്രതിബിംബങ്ങൾ കിട്ടും?",
+      "world": "Kaleidoscope|കാലിഡോസ്കോപ്പ്"
+    },
+    {
+      "name": "Field of view|കാഴ്ചാപരിധി",
+      "why": "Join the eye to each virtual image. A target is visible only if this line strikes the finite mirror.|കണ്ണിനെയും മിഥ്യാ പ്രതിബിംബത്തെയും ബന്ധിപ്പിക്കുക. ആ വര ദർപ്പണത്തിൽ പതിച്ചാൽ മാത്രമേ വസ്തുവിനെ കാണൂ.",
+      "formula": "i = r",
+      "q": "Why does a target disappear?|ഒരു വസ്തു കാഴ്ചയിൽ നിന്ന് മറയുന്നത് എന്തുകൊണ്ട്?",
+      "world": "Rear-view mirror|റിയർവ്യൂ മിറർ"
+    },
+    {
+      "name": "Air, water and glass|വായു, ജലം, ഗ്ലാസ്",
+      "why": "A higher index reduces speed and bends an oblique incoming ray toward the normal.|അപവർത്തനാങ്കം കൂടുമ്പോൾ വേഗം കുറയുന്നു. ചരിഞ്ഞു വരുന്ന രശ്മി ലംബത്തോട് അടുക്കും.",
+      "formula": "n₁ sin i = n₂ sin r • v = c/n",
+      "q": "Where is the ray slower?|പ്രകാശത്തിന്റെ വേഗം എവിടെ കുറവാണ്?",
+      "world": "Swimming pool|നീന്തൽക്കുളം"
+    },
+    {
+      "name": "Refraction through a glass prism|ഗ്ലാസ് പ്രിസത്തിലെ അപവർത്തനം",
+      "why": "The two faces have different normals. A steep internal angle can reflect light back inside.|രണ്ട് മുഖങ്ങളുടെയും ലംബം വ്യത്യസ്തമാണ്. വലിയ കോണിൽ ഉള്ളിൽ പ്രതിപതനം നടക്കാം.",
+      "formula": "n₁ sin i = n₂ sin r",
+      "q": "Does the outgoing ray follow the original direction?|പുറത്തുവരുന്ന രശ്മിക്ക് ആദ്യത്തെ ദിശ തന്നെയാണോ?",
+      "world": "Glass prism|ഗ്ലാസ് പ്രിസം"
+    },
+    {
+      "name": "Apparent depth|ദൃശ്യ ആഴം",
+      "why": "Rays leaving water bend away from the normal. Near vertical viewing, their extensions meet above the object.|വെള്ളത്തിൽ നിന്നുള്ള രശ്മികൾ ലംബത്തിൽ നിന്ന് അകലുന്നു. ഏതാണ്ട് ലംബമായി നോക്കുമ്പോൾ നീട്ടിയ രേഖകൾ വസ്തുവിനു മുകളിൽ കൂടും.",
+      "formula": "d′ ≈ d / 1.333",
+      "q": "Why does a coin appear raised?|നാണയം ഉയർന്നു കാണുന്നതെന്തുകൊണ്ട്?",
+      "world": "Coin in water|വെള്ളത്തിലെ നാണയം"
+    },
+    {
+      "name": "Total internal reflection and optical fibre|പൂർണ ആന്തരിക പ്രതിപതനവും ഒപ്റ്റിക്കൽ ഫൈബറും",
+      "why": "Only the high-to-low index path above the critical angle traps light. The curved guide uses glass with an air boundary.|കൂടിയ അപവർത്തനാങ്കത്തിൽ നിന്ന് കുറഞ്ഞതിലേക്ക് ക്രിട്ടിക്കൽ കോണിലും വലിയ കോണിൽ പോകുമ്പോഴാണ് പൂർണ ആന്തരിക പ്രതിപതനം. ഇവിടെ ഗ്ലാസിനു പുറത്ത് വായുവാണ്.",
+      "formula": "sin C = 1 / 1.5",
+      "q": "Can light entering glass from air be totally reflected?|വായുവിൽ നിന്ന് ഗ്ലാസിലേക്കുള്ള പ്രകാശത്തിന് പൂർണ ആന്തരിക പ്രതിപതനം ഉണ്ടാകുമോ?",
+      "world": "Optical cable|ഒപ്റ്റിക്കൽ കേബിൾ"
+    },
+    {
+      "name": "Convex and concave lenses|കോൺവെക്സ്, കോൺകേവ് ലെൻസുകൾ",
+      "why": "Converging rays give an inverted real image. If only their backward extensions meet, the image is upright and virtual. At the focus outgoing rays are parallel.|രശ്മികൾ കൂടുന്നിടത്ത് തലകീഴായ യഥാർഥ പ്രതിബിംബം ലഭിക്കും. പിന്നിലേക്ക് നീട്ടിയ രേഖകൾ മാത്രം കൂടിയാൽ നിവർന്ന മിഥ്യാ പ്രതിബിംബം ലഭിക്കും. ഫോക്കസിൽ നിന്ന് വന്നവ സമാന്തരമായി പോകും.",
+      "formula": "1/f = 1/v − 1/u • m = v/u • f = ±1.5 cm",
+      "q": "Can a screen catch a virtual image?|മിഥ്യാ പ്രതിബിംബം സ്ക്രീനിൽ പതിക്കുമോ?",
+      "world": "Projector|പ്രൊജക്ടർ"
+    },
+    {
+      "name": "Human eye and focus|കണ്ണും ഫോക്കസും",
+      "why": "The eye increases total optical power for a nearer object. Retina distance stays at 2 cm in this simplified eye.|അടുത്ത വസ്തുവിനായി കണ്ണിന്റെ പവർ കൂടുന്നു. ഈ മാതൃകയിൽ റെറ്റിനയിലേക്കുള്ള ദൂരം 2 cm ആണ്.",
+      "formula": "P = 1/u + 1/v",
+      "q": "How does a near object affect the lens?|അടുത്ത വസ്തുവിന് ലെൻസ് എങ്ങനെ മാറുന്നു?",
+      "world": "Reading a book|പുസ്തകം വായിക്കുമ്പോൾ"
+    },
+    {
+      "name": "Myopia and hyperopia|ഹ്രസ്വദൃഷ്ടിയും ദീർഘദൃഷ്ടിയും",
+      "why": "A concave lens reduces excess power in myopia. A convex lens adds missing power in hyperopia. This distant-object model is for learning only.|ഹ്രസ്വദൃഷ്ടിയിൽ കോൺകേവ് ലെൻസ് അധിക പവർ കുറയ്ക്കുന്നു. ദീർഘദൃഷ്ടിയിൽ കോൺവെക്സ് ലെൻസ് പവർ കൂട്ടുന്നു. വിദൂരവസ്തുവിന്റെ പഠനമാതൃക മാത്രം.",
+      "formula": "P = P₁ + P₂",
+      "q": "Which lens moves a short focus back?|മുന്നിലെ ഫോക്കസ് പിന്നിലേക്ക് മാറ്റുന്ന ലെൻസ് ഏതാണ്?",
+      "world": "Spectacles|കണ്ണട"
+    },
+    {
+      "name": "Dispersion of light|പ്രകാശ പ്രകീർണനം",
+      "why": "Violet has a higher index in these glasses and bends more. White light contains all these wavelengths.|ഇവിടെ വയലറ്റിന് അപവർത്തനാങ്കം കൂടുതലാണ്. അതിനാൽ കൂടുതൽ വളയും. വെള്ള വെളിച്ചത്തിൽ ഈ തരംഗദൈർഘ്യങ്ങളെല്ലാം ഉണ്ട്.",
+      "formula": "δ = i + e − A",
+      "q": "Which colour deviates more?|ഏതു നിറമാണ് കൂടുതൽ വ്യതിചലിക്കുന്നത്?",
+      "world": "Spectroscope|സ്പെക്ട്രോസ്കോപ്പ്"
+    },
+    {
+      "name": "RGB colour mixing|വർണമിശ്രണം",
+      "why": "Red and green light together look yellow. Equal amounts of all three yield a neutral shade.|ചുവപ്പും പച്ചയും ചേർന്നാൽ മഞ്ഞയായി തോന്നും. മൂന്നു നിറങ്ങളും തുല്യമായി ചേർത്താൽ ചാരനിറമോ വെള്ളയോ ലഭിക്കും.",
+      "formula": "RGB = (R, G, B)",
+      "q": "Which two lights give yellow?|ഏതു രണ്ടു പ്രകാശങ്ങൾ ചേർന്നാൽ മഞ്ഞ കിട്ടും?",
+      "world": "Screen pixels|സ്ക്രീനിലെ പിക്സലുകൾ"
+    },
+    {
+      "name": "Scattering and sky colours|വിസരണവും ആകാശനിറവും",
+      "why": "More blue scatters sideways along a long path. Direct light loses blue first. This molecular model omits clouds and larger particles.|നീണ്ട പാതയിൽ നീല കൂടുതലായി വശങ്ങളിലേക്ക് വിസരിക്കുന്നു. നേരിട്ടുള്ള പ്രകാശത്തിൽ നീല കുറയുന്നു. മേഘങ്ങളെയും വലിയ കണങ്ങളെയും ഒഴിവാക്കി.",
+      "formula": "Iₛ ∝ 1/λ⁴",
+      "q": "Why does the setting Sun look redder?|അസ്തമയസൂര്യൻ കൂടുതൽ ചുവക്കുന്നത് എന്തുകൊണ്ട്?",
+      "world": "Sunset|സൂര്യാസ്തമയം"
+    },
+    {
+      "name": "Persistence of vision|കാഴ്ചയുടെ തുടർച്ച",
+      "why": "A rapid sequence can look like a time average. Blending here is simulated. Screen refresh rates can change apparent rotation.|വേഗത്തിൽ മാറുന്ന നിറങ്ങൾ ശരാശരി നിറമായി തോന്നാം. ഇവിടെ കലരുന്നത് അനുകരണമാണ്. സ്ക്രീൻ പുതുക്കുന്ന വേഗം ചലനത്തെ ബാധിക്കും.",
+      "formula": "f = rpm / 60",
+      "q": "Can separate sectors appear blended?|വേർതിരിച്ച നിറങ്ങൾ കലർന്നതായി തോന്നുമോ?",
+      "world": "Colour disc|വർണചക്രം"
+    },
+    {
+      "name": "Home energy flow|വീട്ടിലെ ഊർജമാറ്റം",
+      "why": "The device converts part of its input into useful output. We count the remainder as heat.|ലഭിക്കുന്നതിന്റെ ഒരു ഭാഗം ഉപകരണം ഉപയോഗപ്രദമായ രൂപത്തിലാക്കുന്നു. ശേഷിക്കുന്നത് ചൂടായി കണക്കാക്കുന്നു.",
+      "formula": "Pᵢₙ = Pₒᵤₜ + Pₕₑₐₜ",
+      "q": "Where does unused input power go?|ഉപയോഗപ്പെടാത്ത പവർ എവിടെ പോകുന്നു?",
+      "world": "Electric fan|വൈദ്യുത ഫാൻ"
+    },
+    {
+      "name": "Appliance energy use|ഉപകരണങ്ങളുടെ ഊർജ ഉപയോഗം",
+      "why": "A longer run can outweigh a lower power rating. One unit is 1 kWh.|സമയം കൂടിയാൽ കുറഞ്ഞ പവറിലും കൂടുതൽ ഊർജം ചെലവാകും. ഒരു യൂണിറ്റ് 1 kWh ആണ്.",
+      "formula": "E (kWh) = P (W) × t (h) / 1000",
+      "q": "Can a low-power device use more energy?|കുറഞ്ഞ പവറുള്ള ഉപകരണത്തിന് കൂടുതൽ ഊർജം ഉപയോഗിക്കാനാകുമോ?",
+      "world": "Fan and television|ഫാനും ടെലിവിഷനും"
+    },
+    {
+      "name": "Device efficiency|ഉപകരണങ്ങളുടെ കാര്യക്ഷമത",
+      "why": "A more efficient device wastes less heat for the same useful output. B is 80% efficient.|ഒരേ ഉപയോഗപ്രദമായ പവറിന് കാര്യക്ഷമത കൂടിയ ഉപകരണത്തിൽ നഷ്ടം കുറവാണ്. B യുടെ കാര്യക്ഷമത 80% ആണ്.",
+      "formula": "η = Pₒᵤₜ / Pᵢₙ",
+      "q": "Can equal outputs need different inputs?|ഒരേ ഔട്ട്പുട്ടിന് വ്യത്യസ്ത ഇൻപുട്ട് വേണ്ടിവരുമോ?",
+      "world": "Two motors|രണ്ട് മോട്ടോറുകൾ"
+    },
+    {
+      "name": "Power transmission|വൈദ്യുത പ്രേഷണം",
+      "why": "At fixed delivered power, doubling voltage halves current and quarters line loss. The source covers losses. We assume a resistive line and unity power factor.|ലഭിക്കുന്ന പവർ മാറ്റാതെ വോൾട്ടത ഇരട്ടിച്ചാൽ കറന്റ് പകുതിയും നഷ്ടം നാലിലൊന്നും ആകും. നഷ്ടവും സ്രോതസ്സ് നൽകുന്നു. പവർ ഫാക്ടർ ഒന്ന്.",
+      "formula": "I = P/V • Pₗₒₛₛ = I²R",
+      "q": "What if receiving voltage doubles?|ലഭിക്കുന്ന വോൾട്ടത ഇരട്ടിച്ചാൽ എന്താകും?",
+      "world": "Grid lines|ഗ്രിഡ് ലൈനുകൾ"
+    },
+    {
+      "name": "Renewable energy choices|പുനരുപയോഗ ഊർജസ്രോതസ്സുകൾ",
+      "why": "Solar uses 1 m² at 20%. Wind uses 2 m² at 35%, capped at 500 W and stopped outside 3–25 m/s. Hydro uses 2 m head at 70%, capped at 600 W.|സൗരപാനൽ 1 m², 20%. കാറ്റാടി 2 m², 35%, പരമാവധി 500 W. 3–25 m/s പരിധിക്കു പുറത്ത് നിൽക്കും. ജലവൈദ്യുതിക്ക് 2 m ഉയരം, 70%, പരമാവധി 600 W.",
+      "formula": "P ∝ G • P ∝ v³ • P ∝ QH",
+      "q": "Will stronger wind always increase output?|കാറ്റ് കൂടുമ്പോൾ പവർ എപ്പോഴും കൂടുമോ?",
+      "world": "Local generation|പ്രാദേശിക ഉൽപാദനം"
+    },
+    {
+      "name": "Oscillations, period and frequency|ദോലനം, ആവർത്തനകാലം, ആവൃത്തി",
+      "why": "One round trip takes one period. Count full cycles per second for frequency. Small angles, g = 9.8 m/s².|ഒരു പൂർണ ദോലനത്തിന് വേണ്ട സമയമാണ് ആവർത്തനകാലം. സെക്കൻഡിലെ പൂർണ ദോലനങ്ങളുടെ എണ്ണമാണ് ആവൃത്തി. ചെറിയ കോണുകൾ മാത്രം.",
+      "formula": "f = 1/T • T ≈ 2π√(ℓ/g)",
+      "q": "Will a longer pendulum swing faster?|നീളം കൂടിയാൽ ദോലനവേഗം കൂടുമോ?",
+      "world": "Pendulum clock|പെൻഡുലം ക്ലോക്ക്"
+    },
+    {
+      "name": "Forced vibration and resonance|പ്രണോദിത കമ്പനം, അനുനാദം",
+      "why": "The driving fork transfers energy to the other fork. Matching frequencies produce resonance. Response is a normalized illustration.|ആദ്യ ഫോർക്കിൽ നിന്ന് രണ്ടാമത്തേതിലേക്ക് ഊർജം കൈമാറുന്നു. ആവൃത്തികൾ തുല്യമാകുമ്പോൾ അനുനാദം ഉണ്ടാകുന്നു. ആയതി ആപേക്ഷികമാണ്.",
+      "formula": "f₁ = f₂",
+      "q": "When will the second fork respond most strongly?|രണ്ടാം ഫോർക്ക് എപ്പോൾ ഏറ്റവും ശക്തമായി കമ്പനം ചെയ്യും?",
+      "world": "Guitar soundbox|ഗിറ്റാറിന്റെ ശബ്ദപ്പെട്ടി"
+    },
+    {
+      "name": "Longitudinal and transverse waves|അനുദൈർഘ്യവും അനുപ്രസ്ഥവുമായ തരംഗങ്ങൾ",
+      "why": "A particle oscillates about its own position. Motion is parallel to propagation in a longitudinal wave and perpendicular in a transverse wave. Here the medium can vary.|കണം സ്വന്തം മധ്യസ്ഥാനത്തിനു ചുറ്റും കമ്പനം ചെയ്യുന്നു. അനുദൈർഘ്യ തരംഗത്തിൽ കമ്പനം തരംഗദിശയിലും അനുപ്രസ്ഥത്തിൽ അതിന് ലംബമായും നടക്കുന്നു.",
+      "formula": "v = fλ • T = 1/f",
+      "q": "Does the gold particle travel with the wave?|സ്വർണനിറമുള്ള കണം തരംഗത്തോടൊപ്പം സഞ്ചരിക്കുമോ?",
+      "world": "Slinky spring|സ്പ്രിങ്"
+    },
+    {
+      "name": "Echo and reverberation|പ്രതിധ്വനിയും അനുരണനവും",
+      "why": "A strong reflection heard at least 0.1 s later is distinct. Many closely spaced reflections cause reverberation. The soft wall absorbs the pulse in this model.|0.1 s എങ്കിലും കഴിഞ്ഞെത്തുന്ന ശക്തമായ പ്രതിഫലനം വേർതിരിച്ചറിയാം. തുടർച്ചയായ പ്രതിഫലനം അനുരണനമുണ്ടാക്കും. ഇവിടെ മൃദുപ്രതലം ശബ്ദം ആഗിരണം ചെയ്യുന്നു.",
+      "formula": "t = 2d/v • v = 350 m/s",
+      "q": "Why does the sound travel twice the distance?|ശബ്ദം ഇരട്ടി ദൂരം സഞ്ചരിക്കുന്നതെന്തുകൊണ്ട്?",
+      "world": "Auditorium walls|ഓഡിറ്റോറിയം ചുവരുകൾ"
+    },
+    {
+      "name": "Audibility, ultrasound and SONAR|ശ്രവണപരിധി, അൾട്രാസൗണ്ട്, സോണാർ",
+      "why": "The usual human range is about 20 Hz to 20 kHz. SONAR here uses ultrasound. The measured time includes both journeys.|മനുഷ്യന്റെ സാധാരണ ശ്രവണപരിധി 20 Hz മുതൽ 20 kHz വരെയാണ്. സോണാറിൽ അൾട്രാസൗണ്ട് ഉപയോഗിക്കുന്നു. അളക്കുന്ന സമയം രണ്ടു യാത്രകളും ഉൾപ്പെടുന്നു.",
+      "formula": "d = 1500t/2",
+      "q": "Is 40 kHz audible to people?|40 kHz മനുഷ്യന് കേൾക്കാമോ?",
+      "world": "Depth sounding|കടലിന്റെ ആഴം അളക്കൽ"
+    },
+    {
+      "name": "Principal focus and lens power|മുഖ്യഫോക്കസും ലെൻസിന്റെ പവറും",
+      "why": "A convex lens brings parallel rays together. A concave lens diverges them. Convert centimetres to metres before finding power.|കോൺവെക്സ് ലെൻസ് സമാന്തര രശ്മികളെ കേന്ദ്രീകരിക്കുന്നു. കോൺകേവ് ലെൻസ് അവയെ അകറ്റുന്നു. പവർ കാണാൻ ദൂരം മീറ്ററിലാക്കണം.",
+      "formula": "P = 1/f (m)",
+      "q": "Which lens has negative power?|ഏത് ലെൻസിന്റെ പവറാണ് ഋണമായത്?",
+      "world": "Spectacles|കണ്ണട"
+    },
+    {
+      "name": "Compound microscope and telescope|സംയുക്ത സൂക്ഷ്മദർശിനിയും ദൂരദർശിനിയും",
+      "why": "In this microscope the objective forms a magnified inverted image inside the eyepiece focus. In the telescope the intermediate image is at the eyepiece focus for relaxed viewing.|സൂക്ഷ്മദർശിനിയിൽ വലുതും തലകീഴായതുമായ ഇടനില പ്രതിബിംബം നേത്രലെൻസിന്റെ ഫോക്കസിനുള്ളിലാണ്. ദൂരദർശിനിയിൽ അത് നേത്രലെൻസിന്റെ ഫോക്കസിലാണ്.",
+      "formula": "|M| = fₒ/fₑ (∞)",
+      "q": "Which instrument needs a long-focus objective?|ഏത് ഉപകരണത്തിന് കൂടുതൽ ഫോക്കസ് ദൂരമുള്ള ഒബ്ജക്ടീവ് വേണം?",
+      "world": "Observation|നിരീക്ഷണം"
+    },
+    {
+      "name": "Rainbow inside a raindrop|മഴത്തുള്ളിയിലെ മഴവില്ല്",
+      "why": "Sunlight refracts on entry, reflects once inside and refracts again on exit. Only the primary path is drawn.|സൂര്യപ്രകാശം പ്രവേശിക്കുമ്പോൾ അപവർത്തനം സംഭവിക്കുന്നു. ഉള്ളിൽ ഒരിക്കൽ പ്രതിപതിച്ച് പുറത്തുവരുമ്പോൾ വീണ്ടും അപവർത്തനം സംഭവിക്കുന്നു.",
+      "formula": "D = 180° + 2i − 4r",
+      "q": "How many internal reflections form the primary rainbow?|പ്രാഥമിക മഴവില്ലിന് എത്ര ആന്തരിക പ്രതിപതനങ്ങൾ വേണം?",
+      "world": "After rain|മഴയ്ക്ക് ശേഷം"
+    },
+    {
+      "name": "Colour of objects and filters|വസ്തുക്കളുടെ നിറവും ഫിൽട്ടറുകളും",
+      "why": "Only colours present in the source and selected by the object reach the viewer. The model uses three ideal colour channels.|പ്രകാശത്തിൽ ഉള്ളതും വസ്തു പ്രതിഫലിപ്പിക്കുന്നതോ കടത്തിവിടുന്നതോ ആയ നിറങ്ങൾ മാത്രമേ കണ്ണിലെത്തൂ. മൂന്ന് അടിസ്ഥാന നിറങ്ങൾ ഉപയോഗിക്കുന്നു.",
+      "formula": "RGB × RGB",
+      "q": "Can green light make a red object look red?|പച്ച വെളിച്ചത്തിൽ ചുവന്ന വസ്തു ചുവപ്പായി കാണുമോ?",
+      "world": "Stage lighting|സ്റ്റേജ് ലൈറ്റുകൾ"
+    },
+    {
+      "name": "Fleming’s left-hand rule|ഫ്ലെമിങ്ങിന്റെ ഇടതുകൈ നിയമം",
+      "why": "Point the forefinger along the field and the middle finger along conventional current. The thumb gives force. The perpendicular wire is 0.2 m long.|ചൂണ്ടുവിരൽ മണ്ഡലദിശയിലും നടുവിരൽ പ്രവാഹദിശയിലും പിടിക്കുമ്പോൾ തള്ളവിരൽ ബലദിശ കാണിക്കുന്നു. ചാലകത്തിന്റെ നീളം 0.2 m.",
+      "formula": "F = BIL",
+      "q": "Which way does the conductor move?|ചാലകം ഏത് ദിശയിൽ നീങ്ങും?",
+      "world": "Motor armature|മോട്ടോർ ആർമേച്ചർ"
+    },
+    {
+      "name": "Moving coil loudspeaker|ചലിക്കും ചുരുൾ ലൗഡ്സ്പീക്കർ",
+      "why": "Alternating current reverses the force on the voice coil. The attached diaphragm vibrates and makes air vibrate. Motion is slowed 100 times.|എസി വോയ്സ് കോയിലിലെ ബലദിശ മാറ്റുന്നു. അതുമായി ബന്ധിച്ച ഡയഫ്രം കമ്പനം ചെയ്ത് വായുവിനെ കമ്പനം ചെയ്യിക്കുന്നു. വേഗം നൂറിലൊന്ന്.",
+      "formula": "T = 1/f",
+      "q": "Why does the cone move back and forth?|ഡയഫ്രം മുന്നോട്ടും പിന്നോട്ടും നീങ്ങുന്നത് എന്തുകൊണ്ട്?",
+      "world": "Speakers|സ്പീക്കറുകൾ"
+    },
+    {
+      "name": "Joule’s law and rated power|ജൂൾ നിയമവും പവറും",
+      "why": "At fixed resistance and time, halving voltage gives a quarter of the heat. Convert minutes to seconds.|പ്രതിരോധവും സമയവും സ്ഥിരമെങ്കിൽ വോൾട്ടത പകുതിയാക്കുമ്പോൾ താപം നാലിലൊന്നാകും. മിനിറ്റ് സെക്കൻഡാക്കുക.",
+      "formula": "I = V/R • H = I²Rt = V²t/R",
+      "q": "Does halving voltage halve the heat?|വോൾട്ടത പകുതിയാക്കിയാൽ താപം പകുതിയാകുമോ?",
+      "world": "Electric iron|ഇസ്തിരിപ്പെട്ടി"
+    },
+    {
+      "name": "Daily and monthly energy meter|ദിവസത്തെയും മാസത്തെയും ഊർജ ഉപഭോഗം",
+      "why": "Multiply the power of each device by its count and running hours. Add the watt-hours and divide by 1000.|ഓരോ ഉപകരണത്തിന്റെയും പവർ, എണ്ണം, സമയം എന്നിവ ഗുണിക്കുക. ആകെ വാട്ട് അവർ 1000 കൊണ്ട് ഹരിക്കുക.",
+      "formula": "E = Σ(nPt)/1000",
+      "q": "Which appliance group uses the most units?|ഏത് കൂട്ടമാണ് കൂടുതൽ യൂണിറ്റ് ഉപയോഗിക്കുന്നത്?",
+      "world": "Electricity bill|വൈദ്യുതി ബിൽ"
+    },
+    {
+      "name": "Household wiring, MCB and RCCB|ഗാർഹിക വയറിങ്, MCB, RCCB",
+      "why": "Parallel loads draw current together. The model MCB opens on overload. The RCCB responds to a difference between outgoing and returning currents. Trip delays are omitted.|സമാന്തര ഉപകരണങ്ങളുടെ കറന്റ് കൂട്ടണം. അമിതഭാരത്തിൽ MCB പാത മുറിക്കുന്നു. പോകുന്നതും മടങ്ങുന്നതുമായ കറന്റിലെ വ്യത്യാസം RCCB തിരിച്ചറിയുന്നു. സമയതാമസം ഒഴിവാക്കി.",
+      "formula": "I = ΣP / 230 V",
+      "q": "Do overload and leakage operate the same device?|അമിതഭാരവും ചോർച്ചയും ഒരേ ഉപകരണമാണോ പ്രവർത്തിപ്പിക്കുന്നത്?",
+      "world": "Distribution board|വിതരണ ബോർഡ്"
+    },
+    {
+      "name": "Levers, fulcrum and balance|ഉത്തോലകങ്ങൾ, ആധാരം, സന്തുലനം",
+      "why": "At balance, effort × effort arm equals load × load arm. Compare the middle part to identify the class. The bar weighs nothing here.|സന്തുലനത്തിൽ യത്നവും യത്നഭുജവും ഗുണിച്ചാൽ രോധവും രോധഭുജവും ഗുണിച്ച അതേ മൂല്യം കിട്ടും. നടുവിലെ സ്ഥാനം ക്രമം നിർണയിക്കുന്നു.",
+      "formula": "E × dₑ = L × dₗ",
+      "q": "What changes when the fulcrum moves?|ആധാരം മാറ്റിയാൽ എന്ത് മാറും?",
+      "world": "Seesaw and tongs|സീസോയും ചിമ്മട്ടിയും"
+    },
+    {
+      "name": "Fixed and movable pulleys|സ്ഥിരക്കപ്പിയും ചരക്കപ്പിയും",
+      "why": "Two supporting strands share a movable load. Pull twice as much rope for the same lift. Friction and machine weight are ignored.|ചരക്കപ്പിയിൽ രണ്ടു കയറുകൾ ഭാരം പങ്കിടുന്നു. ഒരേ ഉയരത്തിന് ഇരട്ടി കയർ വലിക്കണം. ഘർഷണവും കപ്പിയുടെ ഭാരവും അവഗണിക്കുന്നു.",
+      "formula": "Es = Lh",
+      "q": "Does half the force mean half the work?|ബലം പകുതിയാകുമ്പോൾ പ്രവൃത്തിയും പകുതിയാകുമോ?",
+      "world": "Lifting equipment|ഭാരം ഉയർത്തുന്ന യന്ത്രങ്ങൾ"
+    },
+    {
+      "name": "Wheel and axle|ചക്രവും അച്ചുതണ്ടും",
+      "why": "A larger wheel gives a longer effort arm. Both parts rotate through the same angle. Friction is neglected.|ചക്രം വലുതാകുമ്പോൾ യത്നഭുജം കൂടുന്നു. രണ്ടും ഒരേ കോണിൽ തിരിയുന്നു. ഘർഷണം അവഗണിക്കുന്നു.",
+      "formula": "MA = R/r",
+      "q": "Which radius reduces effort when increased?|ഏത് ആരം കൂട്ടിയാൽ യത്നം കുറയും?",
+      "world": "Door handle|വാതിൽപ്പിടി"
+    },
+    {
+      "name": "Interlocking gears|പല്ലുള്ള ചക്രങ്ങൾ",
+      "why": "Meshing gears turn in opposite directions. Fewer teeth on the driven gear increase its speed at the expense of torque.|ബന്ധിപ്പിച്ച ചക്രങ്ങൾ എതിർദിശയിൽ തിരിയുന്നു. ചാലിത ചക്രത്തിന് പല്ലുകൾ കുറവെങ്കിൽ വേഗം കൂടി ടോർക്ക് കുറയും.",
+      "formula": "n₂ = −n₁N₁/N₂",
+      "q": "Can the driven gear turn faster?|ചാലിത ചക്രം കൂടുതൽ വേഗത്തിൽ തിരിയുമോ?",
+      "world": "Gearbox|ഗിയർബോക്സ്"
+    },
+    {
+      "name": "Inclined plane and work|ചരിവുതലവും പ്രവൃത്തിയും",
+      "why": "A longer slope reduces effort but increases distance. Without friction the work for the same height stays equal.|നീളം കൂടുമ്പോൾ യത്നം കുറയും. ദൂരം കൂടും. ഘർഷണമില്ലെങ്കിൽ ഒരേ ഉയരത്തിലേക്ക് ഒരേ പ്രവൃത്തിയാണ്.",
+      "formula": "MA = ℓ/h • Eℓ = Lh",
+      "q": "Can a longer ramp save work?|നീളമുള്ള ചരിവിൽ പ്രവൃത്തി കുറയുമോ?",
+      "world": "Hill roads|മലയോരപാതകൾ"
+    },
+    {
+      "name": "Wedge and screw jack|ആപ്പും സ്ക്രൂ ജാക്കും",
+      "why": "A wedge uses sloping faces. A screw wraps an inclined plane around a cylinder. A smaller pitch reduces the rise per turn. Ideal textbook model.|ആപ്പിൽ ചരിഞ്ഞ പ്രതലങ്ങളുണ്ട്. സിലിണ്ടറിൽ ചുറ്റിയ ചരിവുതലമാണ് സ്ക്രൂ. പിച്ച് കുറഞ്ഞാൽ ഒരു തിരിവിലെ ഉയർച്ച കുറയും. ആദർശ മാതൃക.",
+      "formula": "MA = ℓ/h",
+      "q": "How does a smaller pitch help?|പിച്ച് കുറഞ്ഞാൽ എന്താണ് ഗുണം?",
+      "world": "Screw jack|സ്ക്രൂ ജാക്ക്"
+    },
+    {
+      "name": "AC and DC waveforms|എസി, ഡിസി തരംഗങ്ങൾ",
+      "why": "Each AC cycle has two changes of direction. A steady DC source keeps one direction. The time axis covers 40 ms.|ഓരോ എസി ചക്രത്തിലും രണ്ടു ദിശാമാറ്റമുണ്ട്. സ്ഥിര ഡിസിയിൽ ഒരേ ദിശയാണ്. സമയ അക്ഷം 40 ms കാണിക്കുന്നു.",
+      "formula": "T = 1/f",
+      "q": "How many times per second does 50 Hz AC reverse?|50 Hz എസി സെക്കൻഡിൽ എത്ര തവണ ദിശ മാറും?",
+      "world": "Alternator and cell|ആൾട്ടർനേറ്ററും സെല്ലും"
+    }
+  ],
+  "tips": [
+    [
+      "7–10 · Count complete oscillations. If n cycles take t seconds, T = t/n and f = n/t.|7–10 · പൂർണ ദോലനങ്ങൾ എണ്ണുക. t സെക്കൻഡിൽ n ദോലനങ്ങൾ എങ്കിൽ T = t/n, f = n/t.",
+      "12–19 · On a time graph measure the period. On a distance graph measure the wavelength. Amplitude is measured from the middle.|12–19 · സമയ ഗ്രാഫിൽ ആവർത്തനകാലവും ദൂര ഗ്രാഫിൽ തരംഗദൈർഘ്യവും വായിക്കുക. ആയതി മധ്യസ്ഥാനത്തുനിന്നാണ് അളക്കുന്നത്.",
+      "20–24 · A 0.1 s delay corresponds to 17.5 m in air at 350 m/s. For SONAR use the speed in water.|20–24 · വായുവിൽ 350 m/s വേഗത്തിൽ 0.1 s താമസത്തിന് ദൂരം 17.5 m. സോണാറിന് വെള്ളത്തിലെ വേഗം ഉപയോഗിക്കുക."
+    ],
+    [
+      "32–37 · Convex lens. Beyond 2F gives a smaller image. At 2F the image has equal size. Between F and 2F it is enlarged. Inside F the image is virtual and erect.|32–37 · കോൺവെക്സ് ലെൻസിൽ 2F ന് അപ്പുറത്ത് വസ്തു വച്ചാൽ ചെറിയ പ്രതിബിംബം. 2F ൽ തുല്യ വലുപ്പം. F നും 2F നുമിടയിൽ വലുത്. F നകത്ത് നിവർന്ന മിഥ്യാ പ്രതിബിംബം.",
+      "38–42 · Measure from the optical centre. Distances against the incoming light are negative. Use metres for dioptres.|38–42 · പ്രകാശികകേന്ദ്രത്തിൽ നിന്ന് അളക്കുക. പ്രകാശദിശയ്ക്ക് എതിരായ ദൂരം ഋണമാണ്. ഡയോപ്റ്ററിന് മീറ്റർ ഉപയോഗിക്കുക.",
+      "42–46 · Compare the objective and eyepiece. A telescope has a longer-focus objective. A compound microscope uses a short-focus objective.|42–46 · ദൂരദർശിനിയിലെ ഒബ്ജക്ടീവിന് കൂടിയ ഫോക്കസ് ദൂരവും സൂക്ഷ്മദർശിനിയിലേതിന് കുറഞ്ഞ ഫോക്കസ് ദൂരവുമാണ്."
+    ],
+    [
+      "49–54 · A second inverted prism can recombine the spectrum. Increasing wavelength gives gamma, X-ray, ultraviolet, visible, infrared, microwave and radio waves.|49–54 · തലതിരിച്ച രണ്ടാമത്തെ പ്രിസം വർണങ്ങളെ സംയോജിപ്പിക്കും. തരംഗദൈർഘ്യം കൂടുന്ന ക്രമം ഗാമ, എക്സ്, അൾട്രാവയലറ്റ്, ദൃശ്യപ്രകാശം, ഇൻഫ്രാറെഡ്, മൈക്രോവേവ്, റേഡിയോ.",
+      "55–62 · Red + green gives yellow light. Blue is its complementary colour. A visible beam in a colloid illustrates the Tyndall effect.|55–62 · ചുവപ്പും പച്ചയും ചേർന്നാൽ മഞ്ഞപ്രകാശം. അതിന്റെ പൂരകവർണം നീല. കൊളോയ്ഡിൽ പ്രകാശപാത കാണുന്നത് ടിന്റൽ പ്രഭാവമാണ്.",
+      "63–67 · Accommodation changes lens power. Myopia needs a concave lens and hypermetropia a convex lens. Excess artificial light interferes with night-sky observations.|63–67 · സമഞ്ജനത്തിൽ ലെൻസിന്റെ പവർ മാറുന്നു. ഹ്രസ്വദൃഷ്ടിക്ക് കോൺകേവും ദീർഘദൃഷ്ടിക്ക് കോൺവെക്സും ഉപയോഗിക്കുന്നു. അമിത കൃത്രിമപ്രകാശം ആകാശനിരീക്ഷണത്തെ ബാധിക്കുന്നു."
+    ],
+    [
+      "69–76 · Right thumb along current, curled fingers along field. At a coil end anticlockwise current means north.|69–76 · വലതു പെരുവിരൽ പ്രവാഹദിശയിൽ പിടിക്കുമ്പോൾ മറ്റ് വിരലുകൾ മണ്ഡലദിശയിൽ ചുരുളുന്നു. കോയിലിന്റെ അറ്റത്ത് എതിർഘടികാരദിശയിൽ പ്രവാഹമെങ്കിൽ ഉത്തരധ്രുവം.",
+      "78–83 · In Fleming’s left-hand rule, use field, current and force for forefinger, middle finger and thumb. Reversing both inputs preserves the force direction.|78–83 · ഇടതുകൈയിലെ ചൂണ്ടുവിരൽ മണ്ഡലവും നടുവിരൽ പ്രവാഹവും പെരുവിരൽ ബലവും കാണിക്കുന്നു. മണ്ഡലവും പ്രവാഹവും ഒരുമിച്ച് തിരിച്ചാൽ ബലദിശ മാറില്ല."
+    ],
+    [
+      "97–105 · With fixed current, heat increases with resistance. With fixed voltage, heat decreases with resistance. Keep time fixed for both comparisons.|97–105 · ഒരേ സമയത്ത് കറന്റ് സ്ഥിരമെങ്കിൽ പ്രതിരോധം കൂടുമ്പോൾ താപം കൂടും. വോൾട്ടത സ്ഥിരമെങ്കിൽ താപം കുറയും.",
+      "106–108 · Add the kWh of each appliance. To practise a slab bill, use the rates given in the question and include any fixed charge.|106–108 · ഉപകരണങ്ങളുടെ kWh കൂട്ടുക. സ്ലാബ് നിരക്കിൽ ബിൽ കണക്കാക്കാൻ ചോദ്യത്തിലെ നിരക്കും സ്ഥിര ചാർജും ഉപയോഗിക്കുക.",
+      "109–111 · Solar cells convert sunlight directly to electricity. Local generation reduces transmission losses. Reducing fossil energy use lowers the carbon footprint.|109–111 · സൗരസെല്ലുകൾ സൂര്യപ്രകാശം നേരിട്ട് വൈദ്യുതിയാക്കുന്നു. പ്രാദേശിക ഉൽപ്പാദനം പ്രേഷണനഷ്ടം കുറയ്ക്കും. ഫോസിൽ ഇന്ധന ഉപയോഗം കുറച്ചാൽ കാർബൺ പാദമുദ്ര കുറയും."
+    ],
+    [
+      "115–121 · Changing flux induces emf. Slip rings give AC. A split ring produces pulsating DC. A cell provides nearly steady DC.|115–121 · ഫ്ലക്സ് മാറുമ്പോൾ ഇഎംഎഫ് ഉണ്ടാകുന്നു. സ്ലിപ്പ് റിങ്ങിൽ എസി, സ്പ്ലിറ്റ് റിങ്ങിൽ സ്പന്ദിക്കുന്ന ഡിസി, സെല്ലിൽ ഏതാണ്ട് സ്ഥിര ഡിസി.",
+      "121–128 · Water drives a hydro turbine. In thermal and nuclear stations heat produces steam to drive turbines. Generators convert rotation into electrical energy.|121–128 · ജലവൈദ്യുതിയിൽ വെള്ളം ടർബൈൻ തിരിക്കുന്നു. താപ, ആണവ നിലയങ്ങളിൽ നീരാവി ടർബൈൻ തിരിക്കുന്നു. ജനറേറ്റർ യാന്ത്രികോർജം വൈദ്യുതോർജമാക്കുന്നു.",
+      "129–135 · Compare parallel appliances, fuse heating, MCB overcurrent protection, earth leakage and earthing. Review the textbook sections on electric shock and first aid with your teacher.|129–135 · സമാന്തരബന്ധം, ഫ്യൂസിലെ താപം, MCB, ചോർച്ച, എർത്തിങ് എന്നിവ താരതമ്യം ചെയ്യുക. വൈദ്യുതാഘാതവും പ്രഥമശുശ്രൂഷയും അധ്യാപകനൊപ്പം പാഠപുസ്തകത്തിൽ പരിശോധിക്കുക."
+    ],
+    [
+      "140–148 · The middle part tells you the lever class. First has the fulcrum in the middle, second the load and third the effort. Weight acts through the centre of gravity.|140–148 · നടുവിലെ ഭാഗം നോക്കി ഉത്തോലകത്തിന്റെ ക്രമം തിരിച്ചറിയാം. ഒന്നിൽ ആധാരം, രണ്ടിൽ രോധം, മൂന്നിൽ യത്നം. ഭാരം ഗുരുത്വകേന്ദ്രത്തിലൂടെ പ്രവർത്തിക്കുന്നു.",
+      "148–156 · An ideal machine trades effort for distance. Input work equals output work. A smaller driven gear spins faster. One screw turn advances one pitch.|148–156 · ആദർശയന്ത്രത്തിൽ യത്നം കുറയുമ്പോൾ ദൂരം കൂടുന്നു. നൽകിയ പ്രവൃത്തിയും ലഭിച്ച പ്രവൃത്തിയും തുല്യം. ചെറിയ ചാലിത ഗിയർ വേഗത്തിൽ തിരിയും. ഒരു തിരിവിൽ സ്ക്രൂ ഒരു പിച്ച് നീങ്ങും."
+    ]
+  ],
+  "qa": [
+    [
+      [
+        "A wave travels at 12 m/s. Adjacent crests are 3 m apart. Find f.|12 m/s വേഗമുള്ള തരംഗത്തിലെ അടുത്തടുത്ത ശൃംഗങ്ങളിലെ അകലം 3 m. ആവൃത്തി എത്ര?",
+        "36 Hz",
+        "4 Hz",
+        "0.25 Hz",
+        1,
+        "f = v/λ = 12/3 = 4 Hz. T = 0.25 s."
+      ],
+      [
+        "An echo returns in 0.6 s at 350 m/s. How far is the wall?|350 m/s വേഗത്തിൽ 0.6 s കഴിഞ്ഞ് പ്രതിധ്വനി കേട്ടു. ഭിത്തിയുടെ അകലം എത്ര?",
+        "105 m",
+        "210 m",
+        "175 m",
+        0,
+        "d = vt/2 = 350 × 0.6/2 = 105 m."
+      ],
+      [
+        "What moves from a loudspeaker to a listener?|സ്പീക്കറിൽ നിന്ന് ശ്രോതാവിലേക്ക് എത്തുന്നത് എന്ത്?",
+        "The same air particles|അതേ വായുകണങ്ങൾ",
+        "A vacuum|ശൂന്യത",
+        "Wave energy|തരംഗ ഊർജം",
+        2,
+        "Particles oscillate around their mean positions.|കണങ്ങൾ അവയുടെ മധ്യസ്ഥാനത്തിന് ചുറ്റും കമ്പനം ചെയ്യുന്നു."
+      ]
+    ],
+    [
+      [
+        "For u = −30 cm and f = +15 cm, find v.|u = −30 cm, f = +15 cm എങ്കിൽ v എത്ര?",
+        "−30 cm",
+        "+10 cm",
+        "+30 cm",
+        2,
+        "1/v = 1/f + 1/u = 1/15 − 1/30 = 1/30."
+      ],
+      [
+        "A concave lens has focal length 50 cm in magnitude. Find P.|കോൺകേവ് ലെൻസിന്റെ ഫോക്കസ് ദൂരത്തിന്റെ അളവ് 50 cm. പവർ എത്ര?",
+        "−2 D",
+        "+2 D",
+        "−0.02 D",
+        0,
+        "f = −0.5 m. P = 1/f = −2 D."
+      ],
+      [
+        "Where is a specimen placed for a compound microscope?|സംയുക്ത സൂക്ഷ്മദർശിനിയിൽ വസ്തു എവിടെ വയ്ക്കും?",
+        "Beyond 2F|2F ന് അപ്പുറം",
+        "Between F and 2F|F നും 2F നും ഇടയിൽ",
+        "At F|F ൽ",
+        1,
+        "The objective forms a magnified, real, inverted image.|ഒബ്ജക്ടീവ് വലുതും യഥാർഥവും തലകീഴായതുമായ പ്രതിബിംബം ഉണ്ടാക്കുന്നു."
+      ]
+    ],
+    [
+      [
+        "Which colour deviates most through a glass prism?|ഗ്ലാസ് പ്രിസത്തിൽ ഏറ്റവും വ്യതിചലിക്കുന്ന നിറം ഏത്?",
+        "Red|ചുവപ്പ്",
+        "Violet|വയലറ്റ്",
+        "Green|പച്ച",
+        1,
+        "Violet light has the largest refractive index here.|ഇവിടെ വയലറ്റിനാണ് അപവർത്തനാങ്കം ഏറ്റവും കൂടുതൽ."
+      ],
+      [
+        "A beam becomes visible in a colloid. Name the effect.|കൊളോയ്ഡിൽ പ്രകാശപാത കാണപ്പെടുന്ന പ്രതിഭാസം ഏത്?",
+        "Tyndall effect|ടിന്റൽ പ്രഭാവം",
+        "Dispersion|പ്രകീർണനം",
+        "Persistence|കാഴ്ചയുടെ തുടർച്ച",
+        0,
+        "Colloidal particles scatter light toward the observer.|കൊളോയ്ഡ് കണങ്ങൾ നിരീക്ഷകന്റെ ദിശയിലേക്ക് പ്രകാശം വിസരിപ്പിക്കുന്നു."
+      ],
+      [
+        "Which lens corrects myopia?|ഹ്രസ്വദൃഷ്ടി പരിഹരിക്കാൻ ഏത് ലെൻസ്?",
+        "Convex|കോൺവെക്സ്",
+        "Plane glass|സമതല ഗ്ലാസ്",
+        "Concave|കോൺകേവ്",
+        2,
+        "Diverging rays shift the focus back onto the retina.|രശ്മികൾ അകറ്റി ഫോക്കസ് റെറ്റിനയിൽ എത്തിക്കുന്നു."
+      ]
+    ],
+    [
+      [
+        "Which rule gives field direction around a wire?|കമ്പിക്കു ചുറ്റുമുള്ള മണ്ഡലദിശ അറിയാൻ ഏത് നിയമം?",
+        "Right-hand thumb rule|വലതുകൈ പെരുവിരൽ നിയമം",
+        "Joule’s law|ജൂൾ നിയമം",
+        "Left-hand rule|ഇടതുകൈ നിയമം",
+        0,
+        "Point the thumb along current. The fingers curl along the field.|പെരുവിരൽ പ്രവാഹദിശയിൽ പിടിക്കുമ്പോൾ മടങ്ങിയ വിരലുകൾ മണ്ഡലദിശ കാണിക്കും."
+      ],
+      [
+        "Viewed from one end, the coil current is clockwise. Which pole faces you?|ഒരറ്റത്തു നിന്ന് നോക്കുമ്പോൾ പ്രവാഹം ഘടികാരദിശയിൽ. ആ അറ്റം ഏത് ധ്രുവം?",
+        "N",
+        "S",
+        "Neither|രണ്ടുമല്ല",
+        1,
+        "Clockwise gives south. Anticlockwise gives north.|ഘടികാരദിശയിൽ ദക്ഷിണധ്രുവം. എതിർദിശയിൽ ഉത്തരധ്രുവം."
+      ],
+      [
+        "Which part reverses armature current in a simple DC motor?|ഡിസി മോട്ടോറിൽ ആർമേച്ചർ കറന്റ് തിരിച്ചിടുന്നത് ഏത് ഭാഗമാണ്?",
+        "Brush alone|ബ്രഷ് മാത്രം",
+        "Slip rings|സ്ലിപ്പ് റിങ്ങുകൾ",
+        "Split ring|സ്പ്ലിറ്റ് റിങ്",
+        2,
+        "Changing contacts every half-turn keeps the torque in one direction.|അർധവട്ടം തോറും സമ്പർക്കം മാറുമ്പോൾ ടോർക്ക് ഒരേ ദിശയിൽ തുടരുന്നു."
+      ]
+    ],
+    [
+      [
+        "A 230 V heater draws 2 A for 5 min. Find heat.|230 V ഹീറ്ററിലൂടെ 2 A കറന്റ് 5 മിനിറ്റ് ഒഴുകുന്നു. താപം എത്ര?",
+        "2300 J",
+        "138000 J",
+        "460 J",
+        1,
+        "H = VIt = 230 × 2 × 300 = 138000 J."
+      ],
+      [
+        "Two 50 W fans run for 8 hours. Find energy.|50 W വീതമുള്ള രണ്ടു ഫാനുകൾ 8 മണിക്കൂർ പ്രവർത്തിച്ചു. ഊർജം എത്ര?",
+        "0.8 kWh",
+        "8 kWh",
+        "0.4 kWh",
+        0,
+        "E = 2 × 50 × 8 / 1000 = 0.8 kWh."
+      ],
+      [
+        "What happens to power if voltage halves at fixed resistance?|പ്രതിരോധം മാറാതെ വോൾട്ടത പകുതിയാക്കിയാൽ പവർ എത്രയാകും?",
+        "2P",
+        "P/2",
+        "P/4",
+        2,
+        "P = V²/R. (V/2)²/R = P/4."
+      ]
+    ],
+    [
+      [
+        "What is induced in the rotating coil of a simple DC generator?|ഡിസി ജനറേറ്ററിലെ തിരിയുന്ന കോയിലിൽ ഏത് ഇഎംഎഫ് ഉണ്ടാകുന്നു?",
+        "Alternating emf|പ്രത്യാവർത്തി ഇഎംഎഫ്",
+        "Steady emf|സ്ഥിര ഇഎംഎഫ്",
+        "Zero|പൂജ്യം",
+        0,
+        "The split ring changes the external polarity connections every half-turn.|ഓരോ അർധവട്ടത്തിലും സ്പ്ലിറ്റ് റിങ് ബാഹ്യ ബന്ധങ്ങൾ മാറ്റുന്നു."
+      ],
+      [
+        "An ideal transformer has 600 primary and 150 secondary turns. Input is 120 V AC. Find the output.|പ്രൈമറിയിൽ 600 ചുറ്റും സെക്കൻഡറിയിൽ 150 ചുറ്റും. 120 V എസി നൽകിയാൽ ഔട്ട്പുട്ട് എത്ര?",
+        "480 V",
+        "30 V",
+        "60 V",
+        1,
+        "V₂ = V₁N₂/N₁ = 120 × 150/600 = 30 V."
+      ],
+      [
+        "Which device detects a live–neutral current imbalance?|ഫേസ്, ന്യൂട്രൽ കറന്റുകളിലെ വ്യത്യാസം തിരിച്ചറിയുന്ന ഉപകരണം?",
+        "Energy meter|ഊർജമീറ്റർ",
+        "Transformer|ട്രാൻസ്ഫോർമർ",
+        "RCCB",
+        2,
+        "Leakage can make outgoing and returning currents unequal.|ചോർച്ചയുണ്ടെങ്കിൽ പോകുന്നതും തിരികെ വരുന്നതുമായ കറന്റുകൾ വ്യത്യാസപ്പെടും."
+      ]
+    ],
+    [
+      [
+        "A lever has effort arm 60 cm and load arm 20 cm. Find MA.|യത്നഭുജം 60 cm, രോധഭുജം 20 cm. യാന്ത്രികലാഭം എത്ര?",
+        "⅓",
+        "40",
+        "3",
+        2,
+        "MA = 60/20 = 3."
+      ],
+      [
+        "Which part lies in the middle of a third-class lever?|മൂന്നാം ക്രമ ഉത്തോലകത്തിൽ നടുവിൽ ഏത്?",
+        "Effort|യത്നം",
+        "Load|രോധം",
+        "Fulcrum|ആധാരം",
+        0,
+        "The effort arm is shorter than the load arm. MA < 1.|യത്നഭുജം രോധഭുജത്തേക്കാൾ ചെറുതാണ്. MA < 1."
+      ],
+      [
+        "Lift 200 N by 2 m along an ideal 8 m slope. Find effort.|8 m ചരിവിലൂടെ 200 N ഭാരം 2 m ഉയർത്താൻ എത്ര യത്നം വേണം?",
+        "100 N",
+        "50 N",
+        "400 N",
+        1,
+        "E = Lh/ℓ = 200 × 2/8 = 50 N. W = 400 J."
+      ]
+    ]
+  ],
+  "pages": [
+    [
+      7,
+      11,
+      12,
+      20,
+      21,
+      23
+    ],
+    [
+      28,
+      32,
+      42
+    ],
+    [
+      49,
+      50,
+      52,
+      55,
+      56,
+      57,
+      60,
+      63,
+      65
+    ],
+    [
+      69,
+      73,
+      76,
+      78,
+      81,
+      83
+    ],
+    [
+      97,
+      99,
+      100,
+      102,
+      104,
+      106,
+      108,
+      109
+    ],
+    [
+      115,
+      118,
+      119,
+      120,
+      120,
+      122,
+      124,
+      129
+    ],
+    [
+      143,
+      148,
+      151,
+      152,
+      153,
+      155
+    ]
+  ]
+}
